@@ -15,6 +15,8 @@ function Login() {
     try {
       await signInWithEmailAndPassword(auth, email, senha);
 
+      localStorage.setItem('logado', 'true');
+
       alert("Login realizado!");
       navigate('/principal');
 
